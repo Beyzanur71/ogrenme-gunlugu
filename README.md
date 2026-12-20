@@ -4,3 +4,5 @@ Bu günlükte bilgisayar mühendisliği eğitimimde öğrendiğim yeni konuları
 ## Notlar
 | Tarih | Konu | Not dosyası |
 |---|---|---|
+| 20.12.2026 | C++'da kullanıcıdan girdi alma | [girdi-alma/girdi.md](girdi-alma/girdi.md) |
+
